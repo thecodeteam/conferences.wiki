@@ -1,6 +1,7 @@
 # 2016 Conferences and Event Planning for **EMC {code}**
 
 Here you will find a list of conferences and events that EMC {code} will be attending or participating in as we plan for 2016. 
+
 |  **Show Name** | ***Notes*** | **Location** | **Dates** |  |
 |  ------ | ------ | ------ | ------ | ------ |
 |  [ContainerCamp](https://container.camp/) | *Waiting on info* | San Fran | April 8-15 |  |
