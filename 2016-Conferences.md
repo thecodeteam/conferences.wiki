@@ -4,7 +4,8 @@ Here you will find a list of conferences and events that EMC {code} will be atte
 
 |  **Show Name** | ***Notes*** | **Location** | **Dates** |  |
 |  ------ | ------ | ------ | ------ | ------ |
-|  [ContainerCamp](https://container.camp/) | *Waiting on info* | San Fran | April 8-15 |  |
+|  [ContainerCamp](https://container.camp/) | *Waiting on info* | San Francisco | April 8-15 |  |
+|  OpenStack Summits / Connects / Live | Co-Sponsor (w/ Randy's team) | Austin, Tx | April 25-29 |  |
 |  *EMCWorld* | *Entire Company Event* | *Las Vegas, NV* | *May 4-7* |  |
 |  [OSCON](http://conferences.oreilly.com/oscon/open-source-us) | Sponsor | Austin, TX | May 16-19 | CFP Deadline 11/24 |
 |  [ContainerDays](http://containerdaysaustin.com/2016/) | *Early info - dates/location information only* | Cambridge, MA | May 24-25 | at the NERD |
@@ -48,7 +49,6 @@ Here you will find a list of conferences and events that EMC {code} will be atte
 |  Linux.conf.au | Attend - CFP |  | 1st Week of Feb  |  |
 |  Microsoft Ignite | Attend - CFP |  | Sept 26-30, 2016 |  |
 |  NSDI | No |  |  |  |
-|  OpenStack Summits / Connects / Live | No |  |  |  |
 |  OSDI | No |  |  |  |
 |  Puppet Conf | Attend - CFP  |  |  |  |
 |  Red Hat Summit | No |  |  |  |
