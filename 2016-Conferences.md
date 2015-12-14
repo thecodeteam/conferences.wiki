@@ -23,13 +23,17 @@ Here you will find a list of conferences and events that EMC {code} will be atte
 |  DevOps Days - Edinburgh | Attend - CFP | Edinburgh | July  |  |
 |  [DevOps Days - LA (Co-Located w/Scale14x)](http://www.devopsdays.org/events/2016-losangeles-1day/) | Attend  | Los Angeles, CA | January 22-22 |  |
 |  [DevOps Days - LA (April) ](http://www.devopsdays.org/events/2016-losangeles/) | Attend-CFP | Los Angeles, CA | April 7-8 |  |
-|   |  |  |  |  |
-|  **Possible Additions: ** |  |  |  |  |
+
+
+|  **Possible Additions: ** | ***Notes*** | **Location** | **Dates**  |  |
+|  ------ | ------ | ------ | ------ | ------ |
 |  GlueCon | Attend - CFP | Broomfield, CO | May 25-26, 2016 | Sent email to organizers via form 12/13 |
 |  [Collision Conf ](https://collisionconf.com/) | Sponsor (Similar to Web Summit)? | New Orleans, LA | *April 26-28* | On going Request for CFP - No Deadline |
 |  LISA | Attend - CFP | Boston | December 4-9 |  |
-|   |  |  |  |  |
-|  **Randy's List Details** | ***{code} Participation*** |  |  |  |
+
+
+|  **Randy's List Details** | ***{code} Participation*** | **Location** | **Dates** |  |
+|  ------ | ------ | ------ | ------ | ------ |
 |  All Things Open | Maybe?  | TBD | October 2016? |  |
 |  Apache Big Data Con | No |  |  |  |
 |  ApacheCon | No |  |  |  |
