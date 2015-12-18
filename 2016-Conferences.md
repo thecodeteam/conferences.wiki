@@ -6,8 +6,8 @@ Here you will find a list of conferences and events that EMC {code} will be atte
 
 |  **Show Name** | ***Notes*** | **Location** | **Dates** |  |
 |  ------ | ------ | ------ | ------ | ------ |
-|  [O'Reilly Design Conference](http://conferences.oreilly.com/design/ux-interaction-iot-us) | Attend? | San Francisco, CA | Jan 19-22 |  | 
-|  [Developer Week](http://www.developerweek.com/) | Attend? | San Francisco, CA | February 13-18 |  |  
+|  [O'Reilly Design Conference](http://conferences.oreilly.com/design/ux-interaction-iot-us) | Attend | San Francisco, CA | Jan 19-22 |  | 
+|  [Developer Week](http://www.developerweek.com/) | Attend | San Francisco, CA | February 13-18 |  |  
 |  [ContainerCamp](https://container.camp/) | *Waiting on info* | San Francisco, CA | April 8-15 |  |
 |  [OpenStack Summit](https://www.openstack.org/summit/austin-2016/) | Co-Sponsor (w/ Randy's team) | Austin, Tx | April 25-29 |  |
 |  *EMCWorld* | *Entire Company Event* | *Las Vegas, NV* | *May 4-7* | Host DevOps Day/Conference within a Conference |
