@@ -7,16 +7,20 @@ Here you will find a list of conferences and events that EMC {code} will be atte
 |  **Show Name** | ***Notes*** | **Location** | **Dates** |  |
 |  ------ | ------ | ------ | ------ | ------ |
 |  [O'Reilly Design Conference](http://conferences.oreilly.com/design/ux-interaction-iot-us) | Attend | San Francisco, CA | Jan 19-22 |  | 
+|  [Scale 14x](https://www.socallinuxexpo.org/scale/14x) | Attend | Los Angeles, CA | Jan 21-24 |  | 
 |  [Developer Week](http://www.developerweek.com/) | Attend | San Francisco, CA | February 13-18 |  |  
+|  **Q2** | |  |  |  | 
 |  [ContainerCamp](https://container.camp/) | *Waiting on info* | San Francisco, CA | April 8-15 |  |
 |  [OpenStack Summit](https://www.openstack.org/summit/austin-2016/) | Co-Sponsor (w/ Randy's team) | Austin, Tx | April 25-29 |  |
 |  *EMCWorld* | *Entire Company Event* | *Las Vegas, NV* | *May 4-7* | Host DevOps Day/Conference within a Conference |
 |  [OSCON](http://conferences.oreilly.com/oscon/open-source-us) | Sponsor | Austin, TX | May 16-19 | CFP Deadline 11/24 |
 |  [ContainerDays](http://containerdaysaustin.com/2016/) | *Early info - dates/location information only* | Cambridge, MA | May 24-25 | at the NERD |
 |  [DockerCon](https://blog.docker.com/2015/10/dockercon-us-2016/) | Sponsor | Seattle, WA | June 19-21 |  |
+|  **Q3** | |  |  |  | 
 |  [GopherCon](https://gophercon.com/) | Sponsor | Denver, CO | July 11-13 | [CFP Begins Jan 1](http://cfp.gophercon.com/) |
 |  [LinuxCon/ContainerCon](http://events.linuxfoundation.org/events/linuxcon-north-america) | Sponsor | Toronto, CA | August 22-24 | [CFP Due April 26](http://events.linuxfoundation.org/events/linuxcon-north-america/program/cfp) |
 |  Github Universe | Sponsor - Still waiting on info | San Francisco (Pier 70) | September 14-15 | Emailed again 12/13 - CFP Live Spring |
+|  **Q4** | |  |  |  | 
 |  [LinuxCon EU/ContainerCon EU](http://events.linuxfoundation.org/events/linuxcon-europe) | Co-Sponsor (with EMEA?)  | Berlin, Germany | October 4-6 | [CFP Due June 17](http://events.linuxfoundation.org/events/linuxcon-europe/program/cfp) |
 |  MesosCon | Sponsor |  | Early Dec? | Emailed again 12/13 |
 |  DockerCon EU | Co-Sponsor (with EMEA?) - Still waiting on info |  |  |  |
