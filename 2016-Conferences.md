@@ -22,9 +22,11 @@ Here you will find a list of conferences and events that EMC {code} will be atte
 |  Github Universe | Sponsor - Still waiting on info | San Francisco (Pier 70) | September 14-15 | Emailed again 12/13 - CFP Live Spring |
 |  **Q4** | |  |  |  | 
 |  [LinuxCon EU/ContainerCon EU](http://events.linuxfoundation.org/events/linuxcon-europe) | Co-Sponsor (with EMEA?)  | Berlin, Germany | October 4-6 | [CFP Due June 17](http://events.linuxfoundation.org/events/linuxcon-europe/program/cfp) |
+|  **Waiting on Information** | |  |  |  |
 |  MesosCon | Sponsor |  | Early Dec? | Emailed again 12/13 |
-|  DockerCon EU | Co-Sponsor (with EMEA?) - Still waiting on info |  |  |  |
-|  MesosCon EU | Co-Sponsor (with EMEA?) - Still waiting on info |  |  | Emailed again 12/13 |
+|  DockerCon EU | Co-Sponsor (with EMEA) |  |  |  |
+|  MesosCon EU | Co-Sponsor (with EMEA) |  |  | Emailed again 12/13 |
+|  **Quarterly Events** | |  |  |  |
 |  Container Summit | Attend - CFP |  |  | 1 CS per quarter - Do we want to participate in one?  |
 |  **DevOps Days** |  |  |  |  |
 |  DevOps Days - London | Attend - CFP | London | April |  |
