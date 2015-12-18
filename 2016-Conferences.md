@@ -26,6 +26,7 @@ Here you will find a list of conferences and events that EMC {code} will be atte
 |  DockerCon EU | Co-Sponsor (with EMEA?) - Still waiting on info |  |  |  |
 |  MesosCon EU | Co-Sponsor (with EMEA?) - Still waiting on info |  |  | Emailed again 12/13 |
 |  Container Summit | Attend - CFP |  |  | 1 CS per quarter - Do we want to participate in one?  |
+|  **DevOps Days** |  |  |  |  |
 |  DevOps Days - London | Attend - CFP | London | April |  |
 |  DevOps Days - Germany | Push Local Marketing Team | Kiel, Germany | May 12-13 |  |
 |  [DevOps Days - Seattle](http://www.devopsdays.org/events/2016-seattle/) | [Attend - CFP](http://www.devopsdays.org/events/2016-seattle/propose/) | Seattle, WA | May 12-13 |  |
