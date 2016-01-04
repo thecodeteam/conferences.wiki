@@ -1,4 +1,4 @@
-Welcome to the conferences wiki!
+# Conferences for 2016
 
 ***
 # 2016 Conferences and Event Planning for **EMC {code}**
