@@ -5,7 +5,7 @@ Welcome to the conferences wiki!
 
 Here you will find a list of conferences and events that EMC {code} will be attending or participating in as we plan for 2016. 
 
-|  **Show Name** | ***Notes*** | **Location** | **Dates** |  |
+|  **Show Name** | ***Notes*** | **Location** | **Dates** | **Additional Details** |
 |  ------ | ------ | ------ | ------ | ------ |
 |  [O'Reilly Design Conference](http://conferences.oreilly.com/design/ux-interaction-iot-us) | Attend | San Francisco, CA | Jan 19-22 |  | 
 |  [Scale 14x](https://www.socallinuxexpo.org/scale/14x) | Attend | Los Angeles, CA | Jan 21-24 |  | 
