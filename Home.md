@@ -1,6 +1,8 @@
 # Conferences for 2016
 
+**`
 ***
+`*
 # 2016 Conferences and Event Planning for **EMC {code}**
 
 Here you will find a list of conferences and events that EMC {code} will be attending or participating in as we plan for 2016. 
@@ -39,7 +41,7 @@ Here you will find a list of conferences and events that EMC {code} will be atte
 
 
 |  **Possible Additions: ** | ***Notes*** | **Location** | **Dates**  |  |  | 
-|  ------ | ------ | ------ | ------ | ------ |
+|  ------ | ------ | ------ | ------ | ------ | ------ |
 |  GlueCon | Attend - CFP | Broomfield, CO | May 25-26, 2016 | Sent email to organizers via form 12/13 |  | 
 |  [Collision Conf ](https://collisionconf.com/) | Sponsor (Similar to Web Summit)? | New Orleans, LA | *April 26-28* | On going Request for CFP - No Deadline |  | 
 |  LISA | Attend - CFP | Boston | December 4-9 |  |  | 
@@ -68,4 +70,3 @@ Here you will find a list of conferences and events that EMC {code} will be atte
 |  Southern California Linux Expo | Maybe send Steve at least? So Local!  |  | Jan 21-24, 2016 |  |
 |  Strata | No |  |  |  |
 |  Velocity Conference | Attend - CFP | Santa Clara | June 21-23, 2016 |  |
-
