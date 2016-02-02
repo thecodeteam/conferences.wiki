@@ -9,7 +9,7 @@ Here you will find a list of conferences and events that EMC {code} will be atte
 |  [Scale 14x](https://www.socallinuxexpo.org/scale/14x) | Attend | Los Angeles, CA | Jan 21-24 |  |
 |  [Developer Week](http://www.developerweek.com/) | Attend | San Francisco, CA | February 13-18 |  | 
 |  **Q2** | |  |  |  | 
-|  [ContainerCamp](https://container.camp/) | *Waiting on info* | San Francisco, CA | April 8-15 | CFP March 11 |
+|  [ContainerCamp](https://container.camp/) | *Waiting on info* | San Francisco, CA | April 8-15 | CFP March 4 |
 |  [OpenStack Summit](https://www.openstack.org/summit/austin-2016/) | Co-Sponsor (w/ Randy's team) | Austin, Tx | April 25-29 |CFP Feb 2  |
 |  *EMCWorld* | *Entire Company Event* | *Las Vegas, NV* | *May 4-7* | Host Summit/Conference within a Conference | 
 |  [OSCON](http://conferences.oreilly.com/oscon/open-source-us) | Sponsor | Austin, TX | May 16-19 | CFP Deadline 11/24 |  | 
