@@ -38,7 +38,7 @@ Here you will find a list of conferences and events that EMC {code} will be atte
 
 |  **Possible Additions: ** | ***Notes*** | **Location** | **Dates**  |  | 
 |  ------ | ------ | ------ | ------ | ------ |
-|  GlueCon | Attend - CFP | Broomfield, CO | May 25-26, 2016 | Sent email to organizers via form 12/13 | 
+|  GlueCon | Attend - CFP | Broomfield, CO | May 25-26, 2016 | CFP by May 1, walking floor | 
 |  [Collision Conf ](https://collisionconf.com/) | Sponsor (Similar to Web Summit)? | New Orleans, LA | *April 26-28* | On going Request for CFP - No Deadline |
 |  LISA | Attend - CFP | Boston | December 4-9 |  |
 
