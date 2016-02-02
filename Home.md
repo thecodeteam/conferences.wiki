@@ -6,7 +6,7 @@ Here you will find a list of conferences and events that EMC {code} will be atte
 
 |  **Show Name** | ***Notes*** | **Location** | **Dates** | **Additional Details** |
 |  ------ | ------ | ------ | ------ | ------ |
-|  [Scale 14x](https://www.socallinuxexpo.org/scale/14x) | Attend | Los Angeles, CA | Jan 21-24 |  |
+|  [Scale 14x](https://www.socallinuxexpo.org/scale/14x) | Attend | Los Angeles, CA | Jan 21-24 | Steve and David attended |
 |  [Developer Week](http://www.developerweek.com/) | Attend | San Francisco, CA | February 13-18 |  | 
 |  **Q2** | |  |  |  | 
 |  [ContainerCamp](https://container.camp/) | *Waiting on info* | San Francisco, CA | April 8-15 | CFP March 4 |
