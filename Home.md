@@ -6,7 +6,6 @@ Here you will find a list of conferences and events that EMC {code} will be atte
 
 |  **Show Name** | ***Notes*** | **Location** | **Dates** | **Additional Details** |
 |  ------ | ------ | ------ | ------ | ------ |
-|  [O'Reilly Design Conference](http://conferences.oreilly.com/design/ux-interaction-iot-us) | Attend | San Francisco, CA | Jan 19-22 |  |
 |  [Scale 14x](https://www.socallinuxexpo.org/scale/14x) | Attend | Los Angeles, CA | Jan 21-24 |  |
 |  [Developer Week](http://www.developerweek.com/) | Attend | San Francisco, CA | February 13-18 |  | 
 |  **Q2** | |  |  |  | 
