@@ -12,7 +12,7 @@ Here you will find a list of conferences and events that EMC {code} will be atte
 |  [ContainerCamp](https://container.camp/) | *Waiting on info* | San Francisco, CA | April 8-15 | CFP March 4 |
 |  [OpenStack Summit](https://www.openstack.org/summit/austin-2016/) | Co-Sponsor (w/ Randy's team) | Austin, Tx | April 25-29 |CFP Feb 2  |
 |  *EMCWorld* | *Entire Company Event* | *Las Vegas, NV* | *May 4-7* | Host Summit/Conference within a Conference | 
-|  [OSCON](http://conferences.oreilly.com/oscon/open-source-us) | Sponsor | Austin, TX | May 16-19 | CFP Nov 24 |  | 
+|  [OSCON](http://conferences.oreilly.com/oscon/open-source-us) | Sponsor | Austin, TX | May 16-19 | CFP Nov 24, Steph/Jonas accepted |  | 
 |  [ContainerDays](http://containerdaysaustin.com/2016/) | *Early info - dates/location information only* | Cambridge, MA | May 24-25 | at the NERD |
 |  MesosCon | Sponsor |  | June 1-2 | CFP March 9 | 
 |  [DockerCon](https://blog.docker.com/2015/10/dockercon-us-2016/) | Sponsor | Seattle, WA | June 19-21 | CFP March 18  |
