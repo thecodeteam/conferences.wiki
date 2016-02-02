@@ -14,7 +14,7 @@ Here you will find a list of conferences and events that EMC {code} will be atte
 |  *EMCWorld* | *Entire Company Event* | *Las Vegas, NV* | *May 4-7* | Host Summit/Conference within a Conference | 
 |  [OSCON](http://conferences.oreilly.com/oscon/open-source-us) | Sponsor | Austin, TX | May 16-19 | CFP Deadline 11/24 |  | 
 |  [ContainerDays](http://containerdaysaustin.com/2016/) | *Early info - dates/location information only* | Cambridge, MA | May 24-25 | at the NERD |
-|  MesosCon | Sponsor |  | June 1-2 |  | 
+|  MesosCon | Sponsor |  | June 1-2 | CFP March 9 | 
 |  [DockerCon](https://blog.docker.com/2015/10/dockercon-us-2016/) | Sponsor | Seattle, WA | June 19-21 | CFP Deadline  March 18, 2016  |
 |  **Q3** | |  |  |  | 
 |  [GopherCon](https://gophercon.com/) | Sponsor | Denver, CO | July 11-13 | [CFP Begins Jan 1](http://cfp.gophercon.com/) |
