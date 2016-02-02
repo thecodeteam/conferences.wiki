@@ -12,10 +12,10 @@ Here you will find a list of conferences and events that EMC {code} will be atte
 |  [ContainerCamp](https://container.camp/) | *Waiting on info* | San Francisco, CA | April 8-15 | CFP March 4 |
 |  [OpenStack Summit](https://www.openstack.org/summit/austin-2016/) | Co-Sponsor (w/ Randy's team) | Austin, Tx | April 25-29 |CFP Feb 2  |
 |  *EMCWorld* | *Entire Company Event* | *Las Vegas, NV* | *May 4-7* | Host Summit/Conference within a Conference | 
-|  [OSCON](http://conferences.oreilly.com/oscon/open-source-us) | Sponsor | Austin, TX | May 16-19 | CFP Deadline 11/24 |  | 
+|  [OSCON](http://conferences.oreilly.com/oscon/open-source-us) | Sponsor | Austin, TX | May 16-19 | CFP Nov 24 |  | 
 |  [ContainerDays](http://containerdaysaustin.com/2016/) | *Early info - dates/location information only* | Cambridge, MA | May 24-25 | at the NERD |
 |  MesosCon | Sponsor |  | June 1-2 | CFP March 9 | 
-|  [DockerCon](https://blog.docker.com/2015/10/dockercon-us-2016/) | Sponsor | Seattle, WA | June 19-21 | CFP Deadline  March 18, 2016  |
+|  [DockerCon](https://blog.docker.com/2015/10/dockercon-us-2016/) | Sponsor | Seattle, WA | June 19-21 | CFP March 18  |
 |  **Q3** | |  |  |  | 
 |  [GopherCon](https://gophercon.com/) | Sponsor | Denver, CO | July 11-13 | [CFP Begins Jan 1](http://cfp.gophercon.com/) |
 |  [LinuxCon/ContainerCon](http://events.linuxfoundation.org/events/linuxcon-north-america) | Sponsor | Toronto, CA |  August 22-24 | [CFP Due April 26](http://events.linuxfoundation.org/events/linuxcon-north-america/program/cfp) | 
